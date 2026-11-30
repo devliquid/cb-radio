@@ -33,7 +33,7 @@ The sideband switch. **OFF** is AM, which is how most CB talk works. **USB** and
 - A sideband radio hears an AM station with a carrier whistle under the voice.
 - The mode you're on shows next to the frequency on the display.
 
-Click a label, click the slot, scroll over it, or click it and use the arrow keys.
+Click the switch where you want the lever, or drag the lever. You can also scroll over it, or click it and use the arrow keys.
 
 ### CLARIFIER
 
@@ -208,7 +208,7 @@ On the computer:
 
 ## On an Android phone
 
-- Everything on the radio works by touch: drag a knob up or down to turn it, tap a switch's labels, tap a light on the band strip to tune there.
+- Everything on the radio works by touch: drag a knob up or down to turn it, tap or slide a switch's lever, tap a light on the band strip to tune there.
 - The Back button closes SETUP. On the radio, it puts the app in the background.
 - A phone can't be the base station, and SETUP has no push-to-talk key or speaker choice. The radio uses the phone's speaker, or your headset or Bluetooth when one is connected.
 - Google Play installs updates. **Check for updates** says when a newer version is out and opens its Play page; your settings stay.
