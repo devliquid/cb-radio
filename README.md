@@ -68,6 +68,7 @@ Each PC keeps its own settings, and they're still there after a restart.
 - **Mute and report:** **Heard on the air…** opens the same list as clicking the display line (see [Mute and report](#mute-and-report)).
 - **Manual:** how everything on the radio works. Read it in SETUP, or open it as a text document or a PDF. It is also here as [MANUAL.md](MANUAL.md).
 - **Updates:** shows this version and the latest one on GitHub. **Check for updates** downloads a newer version, closes the radio, installs it and opens the radio again. That works in the installed Windows app and the Linux AppImage. The portable exe and the `.deb` can't replace themselves, so for those it opens the download page instead.
+- **Privacy:** **Privacy policy** opens [PRIVACY.md](PRIVACY.md) in the browser.
 
 ## Mute and report
 

@@ -177,6 +177,10 @@ This manual. Read it in SETUP, or open it as a text document or a PDF.
 
 Shows the version you have and the latest version. **Check for updates** downloads a newer version, closes the radio, installs it and opens the radio again. The portable version and the Linux .deb can't update themselves, so for those it opens the download page. On Android, Google Play installs updates, so it opens the app's Play page.
 
+### Privacy
+
+**Privacy policy** opens the privacy policy in your browser: what the radio sends, where, and what it keeps (no account, no ads, no tracking, and no recordings).
+
 ## Mute and report
 
 Anyone on the same base station and channel can talk, so now and then you may hear someone you'd rather not. Tap or click the line under the display (where the handles show) to open **Heard on the air**, a list of the last people who talked, newest first.
