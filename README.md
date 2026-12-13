@@ -58,7 +58,7 @@ Each PC keeps its own settings, and they're still there after a restart.
 
 - **Your handle:** the name others see when you talk.
 - **Saved base stations:** the list starts with **Render (hosted)**, the hosted base station. To add another, type an address, give it a name ("My server", "Home LAN") and click **Save to list**. Picking a station from the list connects to it straight away. **Delete** removes the selected one.
-- **Base station address:** starts out as the hosted base station, `wss://breaker40-base-station.onrender.com`, so a new install is on the air right away. To use another one, enter `ws://ip:port`, `wss://domain`, just a domain name (the app adds `wss://`), or just an IP (the app adds port 7140), and click **Connect**.
+- **Base station address:** starts out as the hosted base station, `wss://cb.kb3dprints.com`, so a new install is on the air right away. To use another one, enter `ws://ip:port`, `wss://domain`, just a domain name (the app adds `wss://`), or just an IP (the app adds port 7140), and click **Connect**.
 - **Be the base station:** run the relay on this PC, on any port.
 - **Microphone / Speaker:** choose devices, or leave them on Windows default. If a chosen device is unplugged, the app falls back to the default.
 - **Mic level and Mic gain:** talk normally and adjust the gain until the level bar sits in the green, below the dashed line. That's the level other people will hear.
@@ -84,7 +84,7 @@ On Render the base station reads the caller's address from `X-Forwarded-For` (Re
 
 Every copy of the app connects to one **base station** (a small relay server). Everyone using the same base-station address can hear each other.
 
-**The easy way:** do nothing. Every radio starts out connected to the hosted base station at `wss://breaker40-base-station.onrender.com`, so everyone who installs the app can already hear each other. Radios updated from 1.0.2 or earlier that still had the old default (`ws://localhost:7140`) move to it too, unless that PC is hosting.
+**The easy way:** do nothing. Every radio starts out connected to the hosted base station at `wss://cb.kb3dprints.com`, so everyone who installs the app can already hear each other. Radios updated from 1.0.2 or earlier that still had the old default (`ws://localhost:7140`) move to it too, unless that PC is hosting. Until 1.2.2 the hosted base station was on Render (`wss://breaker40-base-station.onrender.com`); radios that update to 1.2.3 or later move from it by themselves.
 
 **On the same Wi-Fi or LAN:** one person opens SETUP and ticks **Host on port 7140**. The app lists addresses such as `ws://192.168.1.20:7140`. Everyone else enters that address and clicks **Connect**. Allow the app through the Windows Firewall if Windows asks.
 

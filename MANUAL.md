@@ -125,7 +125,7 @@ A list of base stations you use. It starts with **Render (hosted)**, the hosted 
 
 The base station you're connected to. Everyone on the same base station can hear each other. You can enter:
 
-- `wss://` and a domain, such as `wss://breaker40-base-station.onrender.com`
+- `wss://` and a domain, such as `wss://cb.kb3dprints.com`
 - just a domain name (the radio adds `wss://`)
 - `ws://` with an IP address and port, such as `ws://192.168.1.20:7140`
 - just an IP address (the radio adds port 7140)

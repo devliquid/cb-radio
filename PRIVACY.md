@@ -1,6 +1,6 @@
 # Breaker 40 CB: privacy policy
 
-_Last updated: November 28, 2026_
+_Last updated: December 13, 2026_
 
 Breaker 40 CB is a push-to-talk radio app for Android, Windows and Linux. This page explains what it does with your information. The short version: it has no accounts, no ads and no tracking, and it doesn't keep recordings.
 
@@ -8,7 +8,7 @@ Breaker 40 CB is a push-to-talk radio app for Android, Windows and Linux. This p
 
 - **Your voice, only while you hold the talk button.** The app records from the microphone only while you press PUSH TO TALK (or the talk key on a computer). That sound goes straight to the base station you're connected to, which passes it live to the other radios on the same channel and then forgets it. Nothing is recorded or saved, either on the base station or in the app.
 - **Your handle and channel.** The handle you type in SETUP (a nickname, not your real name unless you choose that) and the channel you're tuned to go to the base station, so the other radios can show who is talking. The base station keeps them only while you're connected.
-- **Your IP address.** Like any internet connection, the base station and the company that hosts it can see your IP address. The base station doesn't log it. The default base station runs on [Render](https://render.com), which may keep short-term connection logs under its own [privacy policy](https://render.com/privacy).
+- **Your IP address.** Like any internet connection, the base station and the company that hosts it can see your IP address. The base station doesn't log it. Since version 1.2.3 the default base station (`cb.kb3dprints.com`) runs on our own server, rented from [DigitalOcean](https://www.digitalocean.com), and the web server in front of it keeps no access logs. Versions up to 1.2.2 used one on [Render](https://render.com), which may keep short-term connection logs under its own [privacy policy](https://render.com/privacy); it stays on for a while so older radios keep working.
 - **Update checks.** When you open SETUP or tap Check for updates, the app asks GitHub which version is the latest. GitHub sees that request under its own [privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Reports
