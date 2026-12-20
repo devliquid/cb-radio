@@ -119,7 +119,7 @@ The name others see when you talk, up to 16 letters.
 
 ### Saved base stations
 
-A list of base stations you use. It starts with **Render (hosted)**, the hosted base station. To add one, type its address, give it a name and click **Save to list**. Pick one from the list to connect to it. **Delete** removes the selected one.
+A list of base stations you use. It starts with **Breaker 40 (hosted)**, the hosted base station. To add one, type its address, give it a name and click **Save to list**. Pick one from the list to connect to it. **Delete** removes the selected one.
 
 ### Base station address
 

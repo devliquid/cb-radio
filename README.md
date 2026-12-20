@@ -57,7 +57,7 @@ A CB radio for Windows, Linux and Android, with the 40 CB channels plus the 10 a
 Each PC keeps its own settings, and they're still there after a restart.
 
 - **Your handle:** the name others see when you talk.
-- **Saved base stations:** the list starts with **Render (hosted)**, the hosted base station. To add another, type an address, give it a name ("My server", "Home LAN") and click **Save to list**. Picking a station from the list connects to it straight away. **Delete** removes the selected one.
+- **Saved base stations:** the list starts with **Breaker 40 (hosted)**, the hosted base station. To add another, type an address, give it a name ("My server", "Home LAN") and click **Save to list**. Picking a station from the list connects to it straight away. **Delete** removes the selected one.
 - **Base station address:** starts out as the hosted base station, `wss://cb.kb3dprints.com`, so a new install is on the air right away. To use another one, enter `ws://ip:port`, `wss://domain`, just a domain name (the app adds `wss://`), or just an IP (the app adds port 7140), and click **Connect**.
 - **Be the base station:** run the relay on this PC, on any port.
 - **Microphone / Speaker:** choose devices, or leave them on Windows default. If a chosen device is unplugged, the app falls back to the default.
@@ -75,16 +75,16 @@ Each PC keeps its own settings, and they're still there after a restart.
 Click or tap the line under the display to open **Heard on the air**: the last people who talked, newest first.
 
 - **Mute** stops this radio playing that handle (voice, carrier and display). It's saved, and **Unmute** undoes it.
-- **Report** picks a reason, tells the base station and mutes them. When two different internet addresses report the same radio within 30 minutes, the base station won't let that address transmit for 30 minutes, even after reconnecting. Every report is written to the base station's log: for the hosted one, the **Logs** tab of the service on Render.
+- **Report** picks a reason, tells the base station and mutes them. When two different internet addresses report the same radio within 30 minutes, the base station won't let that address transmit for 30 minutes, even after reconnecting. Every report is written to the base station's log.
 - Before someone's first transmission, the radio shows the on-the-air rules and asks them to agree.
 
-On Render the base station reads the caller's address from `X-Forwarded-For` (Render sets `RENDER`, which turns that on). Behind another proxy, set `TRUST_PROXY=1`. Otherwise it uses the connection's own address.
+Behind a proxy, set `TRUST_PROXY=1` so the base station reads the caller's address from `X-Forwarded-For`. Otherwise it uses the connection's own address.
 
 ## How people find each other
 
 Every copy of the app connects to one **base station** (a small relay server). Everyone using the same base-station address can hear each other.
 
-**The easy way:** do nothing. Every radio starts out connected to the hosted base station at `wss://cb.kb3dprints.com`, so everyone who installs the app can already hear each other. Radios updated from 1.0.2 or earlier that still had the old default (`ws://localhost:7140`) move to it too, unless that PC is hosting. Until 1.2.2 the hosted base station was on Render (`wss://breaker40-base-station.onrender.com`); radios that update to 1.2.3 or later move from it by themselves.
+**The easy way:** do nothing. Every radio starts out connected to the hosted base station at `wss://cb.kb3dprints.com`, so everyone who installs the app can already hear each other. Radios updated from 1.0.2 or earlier that still had the old default (`ws://localhost:7140`) move to it too, unless that PC is hosting. Radios that still have the retired hosted address from 1.2.2 and earlier move to it by themselves when they update.
 
 **On the same Wi-Fi or LAN:** one person opens SETUP and ticks **Host on port 7140**. The app lists addresses such as `ws://192.168.1.20:7140`. Everyone else enters that address and clicks **Connect**. Allow the app through the Windows Firewall if Windows asks.
 
