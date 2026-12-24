@@ -1,6 +1,6 @@
 # Breaker 40 CB: privacy policy
 
-_Last updated: December 20, 2026_
+_Last updated: December 24, 2026_
 
 Breaker 40 CB is a push-to-talk radio app for Android, Windows and Linux. This page explains what it does with your information. The short version: it has no accounts, no ads and no tracking, and it doesn't keep recordings.
 
@@ -10,6 +10,7 @@ Breaker 40 CB is a push-to-talk radio app for Android, Windows and Linux. This p
 - **Your handle and channel.** The handle you type in SETUP (a nickname, not your real name unless you choose that) and the channel you're tuned to go to the base station, so the other radios can show who is talking. The base station keeps them only while you're connected.
 - **Your IP address.** Like any internet connection, the base station and the company that hosts it can see your IP address. The base station doesn't log it. Since version 1.2.3 the default base station (`cb.kb3dprints.com`) runs on our own server, rented from [DigitalOcean](https://www.digitalocean.com), and the web server in front of it keeps no access logs. The base station that versions up to 1.2.2 used, on [Render](https://render.com), was shut down on December 20, 2026.
 - **Update checks.** When you open SETUP or tap Check for updates, the app asks GitHub which version is the latest. GitHub sees that request under its own [privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- **The optional bleeper (Windows and Linux).** If you turn on Bleep curse words, the app downloads its speech files once from GitHub, which sees that request under the same privacy statement. After that it works entirely on your device: it listens to incoming voices to find the words, sends nothing anywhere and keeps no recordings.
 
 ## Reports
 

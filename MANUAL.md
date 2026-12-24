@@ -161,6 +161,20 @@ To use your own sound, click **Add a WAV file…** and pick a .wav file. The rad
 
 **Push-to-talk button** (Android only) puts the big talk button at the bottom of the screen under the radio, at the top above it, or in the middle of the radio, with the display above it and the controls below.
 
+### Bleep curse words
+
+Puts a bleep over curse words in what **you** hear. Nobody else's radio changes. It is off until you turn it on, and works on Windows and Linux for now. The first time, it needs a one-time download: the small speech files (8 MB) or the large ones (116 MB), which catch more.
+
+- **It is not a guarantee.** In our tests with computer-made voices, the small files caught about 8 in 10 curse words on a clear signal and about half with static or echo. The large ones caught nearly 9 in 10, and about 8 in 10 with static or echo. Don't rely on it to make the radio safe for children.
+- **It sometimes bleeps an innocent word** that sounds alike, such as "dam" or "shift". The large files do this much less.
+- **You hear everyone a little late:** about 1½ seconds with the small files and 2½ with the large ones.
+- **English only**, and only the words on its list plus the ones you add under **Also bleep these words**. It doesn't understand meaning.
+- Handles on the display are not checked.
+
+It works on your own device. Nothing is recorded, and no voices are sent anywhere for this. **Delete the speech files** turns it off and frees the space.
+
+The speech software is [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0). The small files are its GigaSpeech keyword model (Apache 2.0). The large files are the [Kroko](https://huggingface.co/Banafo/Kroko-ASR) English community model by Banafo ([CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)), repackaged but otherwise unchanged.
+
 ### Mute and report
 
 **Heard on the air…** opens the same list as tapping the display. It also says how many handles you've muted.
